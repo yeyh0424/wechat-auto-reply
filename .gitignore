@@ -1,0 +1,14 @@
+# 运行期产物与隐私数据不入库
+.venv/
+__pycache__/
+*.py[cod]
+.runtime/
+chat_export/
+voice_wav/
+voice_text.json
+diagnostics.log
+*.log
+*.bak-*
+
+# config.json 随仓库提供的是占位模板；启用 AI 后其中含明文 API Key，
+# 请勿提交或分享运行中的 config.json（已跟踪文件的变更需自行留意）。

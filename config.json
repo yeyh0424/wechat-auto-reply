@@ -1,0 +1,20 @@
+{
+  "contact": "",
+  "default_reply": "该账号已暂停使用，请等待人工接管。",
+  "cooldown_seconds": 5.0,
+  "poll_seconds": 1,
+  "preview_only": false,
+  "background_mode": true,
+  "account_directory": "C:/path/to/xwechat_files/your_wxid_account",
+  "detect_voice": true,
+  "ai_enabled": false,
+  "ai_base_url": "http://127.0.0.1:11434/v1",
+  "ai_model": "qwen3:8b",
+  "ai_api_key": "",
+  "ai_persona": "熟識多年的朋友",
+  "ai_max_chars": 25,
+  "ai_timeout": 20,
+  "ai_use_style": false,
+  "ai_style_dir": "",
+  "rules": []
+}
